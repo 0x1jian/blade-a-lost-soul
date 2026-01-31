@@ -1,0 +1,273 @@
+
+* {
+    scroll-behavior: smooth;
+    box-sizing: border-box;
+    overflow: auto;
+}
+
+body {
+    margin: 0;
+    background-image: linear-gradient(to bottom, darkslategray, black);
+}
+
+nav {
+    position: fixed;
+    display: flex;  
+    width: 100%;
+    height: 60px;
+    padding: 0 30px;
+    background:rgba(47, 79, 79, 0.592);
+    padding-top: 10px;
+    backdrop-filter: blur(3px);
+}
+
+#top-nav {
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+}
+
+#top-nav > li > a {
+    text-decoration: none;
+    color: azure;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 90%;
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    grid-template-rows: 300px 400px 1400px 600px 1600px 1400px;
+    gap: 50px;
+}
+
+.container > section {
+    padding-top: 70px;
+    margin: 10px 0;
+    color: azure;
+}
+
+
+#abilities {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 70px repeat(2,1fr);
+    gap: 20px;
+    text-align: justify;
+}   
+
+#abilities > section > img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+#abilities > h2 {
+    grid-column: 1 / span 3;
+}
+
+#traces {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 70px repeat(1,1fr);
+    gap: 20px;
+    text-align: justify;
+}   
+
+#traces > h2 {
+    grid-column: 1 / span 3;
+}
+
+
+#eidolons {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 70px repeat(2,1fr);
+    gap: 20px;
+    text-align: justify;
+}   
+
+#eidolons > h2 {
+    grid-column: 1 / span 3;
+}
+
+#eidolons > section > img {
+    width: 400px;
+    height: auto;
+    object-fit: contain;
+}
+
+#splash-art {
+    justify-self: center;
+    text-align: center;
+}
+
+#media > section > img {
+    width: 1080px;
+    height: auto;
+    object-fit: contain;
+}
+
+footer {
+    color: azure;
+    text-align: center;
+}
+
+
+@media only screen and (max-width: 1380px) {
+    .container{
+        max-width: 90%;
+        width: 100%;
+        grid-template-columns: repeat(1,1fr);
+        grid-template-rows: 400px 400px 2000px 600px 1800px 1000px;
+    }
+
+    #abilities {
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        grid-template-rows: 80px repeat(3,1fr);
+        gap: 20px;
+        text-align: justify;
+    }   
+
+    #abilities > h2 {
+        grid-column: 1 / span 2;
+    }
+
+    #abilities > section > img {
+        width: 100px;
+        height: auto;
+        object-fit: contain;
+    }
+
+    #eidolons {
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        grid-template-rows: 80px repeat(3,1fr);
+        gap: 20px;
+        text-align: justify;
+    }
+
+    #eidolons > h2 {
+        grid-column: 1 / span 2;
+    }
+    
+    #eidolons > section > img {
+        width: 250px;
+        height: auto;
+        object-fit: contain;
+    }
+
+    #splash-art {
+        justify-self: center;
+        text-align: center;
+    }
+
+
+    #media > section > img {
+    width: 600px;
+    height: auto;
+    object-fit: contain;
+    }
+}
+
+
+@media only screen and (max-width: 620px) {
+    nav {
+        position: fixed;
+        display: flex;  
+        width: 100%;
+        height: 60px;
+        padding: 0 30px;
+        align-items: center;
+        justify-content: center;
+        background:darkslategray;
+        padding-top: 10px;
+        backdrop-filter: blur(10px);
+    }
+
+    #top-nav {
+        display: flex;
+        list-style-type: none;
+        gap: 20px;
+    }
+
+    .container{
+        max-width: 90%;
+        width: 100%;
+        grid-template-columns: repeat(1,1fr);
+        grid-template-rows: 500px 600px 3020px 1100px 3020px 700px;
+    }
+
+    .container > section {
+        color: azure;
+    }
+
+    #abilities {
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        grid-template-rows: 80px repeat(6,1fr);
+        gap: 20px;
+        text-align: justify;
+    }   
+
+    #abilities > h2 {
+        grid-column: 1 / span 1;
+    }
+
+    #abilities > section > img {
+        width: 100px;
+        height: auto;
+        object-fit: contain;
+    }
+
+    #traces {
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        grid-template-rows: 80px repeat(3,1fr);
+        gap: 20px;
+        text-align: justify;
+    }
+
+    #traces > h2 {
+        grid-column: 1 / span 1;
+    }
+    
+     #traces > section > img {
+        width: 100px;
+        height: auto;
+        object-fit: contain;
+    }
+
+
+    #eidolons {
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        grid-template-rows: 80px repeat(6,1fr);
+        gap: 20px;
+        text-align: justify;
+    }
+
+    #eidolons > h2 {
+        grid-column: 1 / span 1;
+    }
+    
+    #eidolons > section > img {
+        width: 250px;
+        height: auto;
+        object-fit: contain;
+    }
+
+    #splash-art {
+        justify-self: center;
+        text-align: center;
+    }
+
+    #media > section > img {
+    width: 400px;
+    height: auto;
+    object-fit: contain;
+    }
+    
+    
+}
